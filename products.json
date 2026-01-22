@@ -1,0 +1,109 @@
+{ "index": { "_index": "products" } }
+{ "id":"1","name":"iPhone 14","description":"Apple flagship smartphone","brand":"Apple","category":"Mobile","price":79999,"rating":4.7,"in_stock":true,"created_at":"2025-01-01" }
+{ "index": { "_index": "products" } }
+{ "id":"2","name":"iPhone 13","description":"Apple smartphone with A15 chip","brand":"Apple","category":"Mobile","price":59999,"rating":4.5,"in_stock":false,"created_at":"2024-12-01" }
+{ "index": { "_index": "products" } }
+{ "id":"3","name":"MacBook Air M1","description":"Apple lightweight laptop","brand":"Apple","category":"Laptop","price":99999,"rating":4.8,"in_stock":true,"created_at":"2024-11-15" }
+{ "index": { "_index": "products" } }
+{ "id":"4","name":"Apple Watch SE","description":"Smartwatch with fitness tracking","brand":"Apple","category":"Electronics","price":29999,"rating":4.4,"in_stock":true,"created_at":"2024-10-10" }
+{ "index": { "_index": "products" } }
+{ "id":"5","name":"AirPods Pro","description":"Noise cancelling earbuds","brand":"Apple","category":"Accessories","price":24999,"rating":4.6,"in_stock":false,"created_at":"2024-09-20" }
+
+{ "index": { "_index": "products" } }
+{ "id":"6","name":"Samsung Galaxy S23","description":"Samsung premium smartphone","brand":"Samsung","category":"Mobile","price":74999,"rating":4.6,"in_stock":true,"created_at":"2025-01-03" }
+{ "index": { "_index": "products" } }
+{ "id":"7","name":"Samsung Galaxy A54","description":"Mid range Samsung phone","brand":"Samsung","category":"Mobile","price":38999,"rating":4.3,"in_stock":true,"created_at":"2024-12-05" }
+{ "index": { "_index": "products" } }
+{ "id":"8","name":"Samsung Galaxy Buds 2","description":"Wireless earbuds","brand":"Samsung","category":"Accessories","price":11999,"rating":4.2,"in_stock":false,"created_at":"2024-11-10" }
+{ "index": { "_index": "products" } }
+{ "id":"9","name":"Samsung Smart TV 55","description":"4K UHD Smart TV","brand":"Samsung","category":"Electronics","price":55999,"rating":4.5,"in_stock":true,"created_at":"2024-10-01" }
+{ "index": { "_index": "products" } }
+{ "id":"10","name":"Samsung Galaxy Book","description":"Samsung thin laptop","brand":"Samsung","category":"Laptop","price":84999,"rating":4.4,"in_stock":false,"created_at":"2024-09-15" }
+
+{ "index": { "_index": "products" } }
+{ "id":"11","name":"Sony WH-1000XM5","description":"Noise cancelling headphones","brand":"Sony","category":"Accessories","price":29999,"rating":4.8,"in_stock":true,"created_at":"2024-11-20" }
+{ "index": { "_index": "products" } }
+{ "id":"12","name":"Sony Bravia 65","description":"Premium 4K LED TV","brand":"Sony","category":"Electronics","price":139999,"rating":4.7,"in_stock":true,"created_at":"2024-10-05" }
+{ "index": { "_index": "products" } }
+{ "id":"13","name":"Sony PlayStation 5","description":"Next gen gaming console","brand":"Sony","category":"Electronics","price":49999,"rating":4.9,"in_stock":false,"created_at":"2024-09-25" }
+{ "index": { "_index": "products" } }
+{ "id":"14","name":"Sony Alpha A7","description":"Mirrorless camera","brand":"Sony","category":"Electronics","price":159999,"rating":4.6,"in_stock":true,"created_at":"2024-08-10" }
+{ "index": { "_index": "products" } }
+{ "id":"15","name":"Sony Bluetooth Speaker","description":"Portable speaker","brand":"Sony","category":"Accessories","price":9999,"rating":4.2,"in_stock":true,"created_at":"2024-07-01" }
+
+{ "index": { "_index": "products" } }
+{ "id":"16","name":"Dell XPS 13","description":"Ultra portable laptop","brand":"Dell","category":"Laptop","price":119999,"rating":4.6,"in_stock":false,"created_at":"2024-10-10" }
+{ "index": { "_index": "products" } }
+{ "id":"17","name":"Dell Inspiron 15","description":"Everyday laptop","brand":"Dell","category":"Laptop","price":64999,"rating":4.3,"in_stock":true,"created_at":"2024-09-12" }
+{ "index": { "_index": "products" } }
+{ "id":"18","name":"Dell Monitor 27","description":"QHD IPS monitor","brand":"Dell","category":"Electronics","price":24999,"rating":4.5,"in_stock":true,"created_at":"2024-08-05" }
+{ "index": { "_index": "products" } }
+{ "id":"19","name":"Dell Wireless Mouse","description":"Ergonomic mouse","brand":"Dell","category":"Accessories","price":1999,"rating":4.1,"in_stock":true,"created_at":"2024-07-20" }
+{ "index": { "_index": "products" } }
+{ "id":"20","name":"Dell Gaming Laptop","description":"High performance gaming laptop","brand":"Dell","category":"Laptop","price":149999,"rating":4.7,"in_stock":false,"created_at":"2024-06-18" }
+
+{ "index": { "_index": "products" } }
+{ "id":"21","name":"HP Pavilion 14","description":"Slim laptop for students","brand":"HP","category":"Laptop","price":68999,"rating":4.4,"in_stock":true,"created_at":"2024-11-01" }
+{ "index": { "_index": "products" } }
+{ "id":"22","name":"HP Envy x360","description":"Convertible laptop","brand":"HP","category":"Laptop","price":89999,"rating":4.5,"in_stock":true,"created_at":"2024-10-15" }
+{ "index": { "_index": "products" } }
+{ "id":"23","name":"HP DeskJet Printer","description":"All in one printer","brand":"HP","category":"Electronics","price":7999,"rating":4.2,"in_stock":false,"created_at":"2024-09-05" }
+{ "index": { "_index": "products" } }
+{ "id":"24","name":"HP Wireless Keyboard","description":"Slim keyboard","brand":"HP","category":"Accessories","price":2499,"rating":4.0,"in_stock":true,"created_at":"2024-08-22" }
+{ "index": { "_index": "products" } }
+{ "id":"25","name":"HP Omen Gaming Laptop","description":"High-end gaming laptop","brand":"HP","category":"Laptop","price":159999,"rating":4.6,"in_stock":false,"created_at":"2024-07-30" }
+
+{ "index": { "_index": "products" } }
+{ "id":"26","name":"iPhone SE","description":"Compact Apple smartphone","brand":"Apple","category":"Mobile","price":42999,"rating":4.3,"in_stock":true,"created_at":"2024-06-01" }
+{ "index": { "_index": "products" } }
+{ "id":"27","name":"Samsung Galaxy Tab S8","description":"Premium Android tablet","brand":"Samsung","category":"Electronics","price":58999,"rating":4.5,"in_stock":true,"created_at":"2024-05-15" }
+{ "index": { "_index": "products" } }
+{ "id":"28","name":"Sony Fitness Band","description":"Smart fitness tracker","brand":"Sony","category":"Accessories","price":6999,"rating":4.1,"in_stock":true,"created_at":"2024-04-10" }
+{ "index": { "_index": "products" } }
+{ "id":"29","name":"Dell USB-C Hub","description":"Multiport adapter","brand":"Dell","category":"Accessories","price":3999,"rating":4.2,"in_stock":true,"created_at":"2024-03-20" }
+{ "index": { "_index": "products" } }
+{ "id":"30","name":"HP Webcam HD","description":"Full HD webcam","brand":"HP","category":"Accessories","price":3499,"rating":4.0,"in_stock":true,"created_at":"2024-02-01" }
+
+{ "index": { "_index": "products" } }
+{ "id":"31","name":"Apple iPad Air","description":"Powerful tablet","brand":"Apple","category":"Electronics","price":54999,"rating":4.7,"in_stock":true,"created_at":"2024-01-10" }
+{ "index": { "_index": "products" } }
+{ "id":"32","name":"Samsung Galaxy Watch","description":"Smartwatch","brand":"Samsung","category":"Electronics","price":27999,"rating":4.4,"in_stock":false,"created_at":"2023-12-20" }
+{ "index": { "_index": "products" } }
+{ "id":"33","name":"Sony Home Theatre","description":"Dolby surround system","brand":"Sony","category":"Electronics","price":69999,"rating":4.6,"in_stock":true,"created_at":"2023-11-15" }
+{ "index": { "_index": "products" } }
+{ "id":"34","name":"Dell Backpack","description":"Laptop backpack","brand":"Dell","category":"Accessories","price":2999,"rating":4.1,"in_stock":true,"created_at":"2023-10-05" }
+{ "index": { "_index": "products" } }
+{ "id":"35","name":"HP Mouse","description":"Wireless mouse","brand":"HP","category":"Accessories","price":1499,"rating":4.0,"in_stock":true,"created_at":"2023-09-01" }
+
+{ "index": { "_index": "products" } }
+{ "id":"36","name":"MacBook Pro 14","description":"Apple professional laptop","brand":"Apple","category":"Laptop","price":199999,"rating":4.9,"in_stock":true,"created_at":"2023-08-10" }
+{ "index": { "_index": "products" } }
+{ "id":"37","name":"Samsung Galaxy Z Flip","description":"Foldable smartphone","brand":"Samsung","category":"Mobile","price":99999,"rating":4.5,"in_stock":false,"created_at":"2023-07-25" }
+{ "index": { "_index": "products" } }
+{ "id":"38","name":"Sony Noise Cancelling Earbuds","description":"Premium earbuds","brand":"Sony","category":"Accessories","price":19999,"rating":4.4,"in_stock":true,"created_at":"2023-06-18" }
+{ "index": { "_index": "products" } }
+{ "id":"39","name":"Dell Latitude","description":"Business laptop","brand":"Dell","category":"Laptop","price":109999,"rating":4.5,"in_stock":true,"created_at":"2023-05-10" }
+{ "index": { "_index": "products" } }
+{ "id":"40","name":"HP Chromebook","description":"Lightweight Chrome OS laptop","brand":"HP","category":"Laptop","price":32999,"rating":4.2,"in_stock":true,"created_at":"2023-04-01" }
+
+{ "index": { "_index": "products" } }
+{ "id":"41","name":"Apple MagSafe Charger","description":"Wireless charger","brand":"Apple","category":"Accessories","price":4499,"rating":4.3,"in_stock":true,"created_at":"2023-03-15" }
+{ "index": { "_index": "products" } }
+{ "id":"42","name":"Samsung Power Bank","description":"Fast charging power bank","brand":"Samsung","category":"Accessories","price":2999,"rating":4.1,"in_stock":true,"created_at":"2023-02-10" }
+{ "index": { "_index": "products" } }
+{ "id":"43","name":"Sony Car Audio","description":"Bluetooth car stereo","brand":"Sony","category":"Electronics","price":14999,"rating":4.4,"in_stock":false,"created_at":"2023-01-05" }
+{ "index": { "_index": "products" } }
+{ "id":"44","name":"Dell External HDD","description":"1TB portable hard drive","brand":"Dell","category":"Electronics","price":4999,"rating":4.2,"in_stock":true,"created_at":"2022-12-01" }
+{ "index": { "_index": "products" } }
+{ "id":"45","name":"HP External SSD","description":"512GB SSD","brand":"HP","category":"Electronics","price":7999,"rating":4.5,"in_stock":true,"created_at":"2022-11-15" }
+
+{ "index": { "_index": "products" } }
+{ "id":"46","name":"Apple Pencil","description":"Stylus for iPad","brand":"Apple","category":"Accessories","price":11999,"rating":4.7,"in_stock":true,"created_at":"2022-10-10" }
+{ "index": { "_index": "products" } }
+{ "id":"47","name":"Samsung Curved Monitor","description":"Ultra wide monitor","brand":"Samsung","category":"Electronics","price":34999,"rating":4.6,"in_stock":false,"created_at":"2022-09-01" }
+{ "index": { "_index": "products" } }
+{ "id":"48","name":"Sony DSLR Camera","description":"Professional camera","brand":"Sony","category":"Electronics","price":129999,"rating":4.8,"in_stock":true,"created_at":"2022-08-05" }
+{ "index": { "_index": "products" } }
+{ "id":"49","name":"Dell Mechanical Keyboard","description":"RGB mechanical keyboard","brand":"Dell","category":"Accessories","price":5999,"rating":4.4,"in_stock":true,"created_at":"2022-07-01" }
+{ "index": { "_index": "products" } }
+{ "id":"50","name":"HP Gaming Mouse","description":"High DPI gaming mouse","brand":"HP","category":"Accessories","price":3499,"rating":4.3,"in_stock":true,"created_at":"2022-06-01" }
